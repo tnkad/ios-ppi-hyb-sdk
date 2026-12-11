@@ -3,7 +3,7 @@
 //  Package.swift — TnkPpiHyb iOS SDK (매체사 배포용)
 //
 //  archive.sh 가 생성한 파일이다. 직접 수정하지 말 것.
-//  버전 1.0.10 · 생성 대상 zip: TnkPpiHyb.xcframework.zip
+//  버전 1.0.11 · 생성 대상 zip: TnkPpiHyb.xcframework.zip
 //
 import PackageDescription
 
@@ -19,8 +19,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "TnkPpiHyb",
-            url: "https://github.com/tnkad/ios-ppi-hyb-sdk/releases/download/v1.0.10/TnkPpiHyb.xcframework.zip",
-            checksum: "64a306146f9b5365ca57787c278cf8426af2c0619e00c96639cbeda153c9ed87"
+            url: "https://github.com/tnkad/ios-ppi-hyb-sdk/releases/download/v1.0.11/TnkPpiHyb.xcframework.zip",
+            checksum: "747ae2575b427cdfe19da5bdb3dedcddeb13c8781053cf6c2d2bf6ca43f568ef"
         )
     ]
 )
